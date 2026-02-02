@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Demo - Service Validator</title>
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Demo – Service Validator</h1>
+        <p class="subtitle">Simple demo dashboard proving PostgreSQL, Redis, Kafka and Backend are working.</p>
+      </div>
+      <div class="header-actions">
+        <button id="btnRefresh" class="btn">Refresh</button>
+        <button id="btnDemo" class="btn btn-accent">Run Demo Transaction</button>
+      </div>
+    </header>
+
+    <section class="meta">
+      <div class="pill" id="overallPill">Overall: —</div>
+      <div class="meta-text">
+        <span>Last updated:</span> <strong id="lastUpdated">—</strong>
+        <span class="dot">•</span>
+        <span>Auto refresh:</span> <strong>5s</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Backend Build Info</h2>
+        <button id="btnBuild" class="btn btn-ghost">Load</button>
+      </div>
+      <div id="buildInfo" class="build-grid">
+        <div class="build-item"><span>Version</span><strong id="appVersion">—</strong></div>
+        <div class="build-item"><span>Build Time</span><strong id="buildTime">—</strong></div>
+        <div class="build-item"><span>Git Commit</span><strong id="gitCommit">—</strong></div>
+        <div class="build-item"><span>Git Branch</span><strong id="gitBranch">—</strong></div>
+      </div>
+    </section>
+
+    <section class="grid" id="cards"></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Latest Kafka Consumption</h2>
+        <button id="btnKafkaLast" class="btn btn-ghost">Load</button>
+      </div>
+      <pre id="kafkaLast" class="code">—</pre>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Image Sources (Official)</h2>
+        <button id="btnImages" class="btn btn-ghost">Load</button>
+      </div>
+      <pre id="images" class="code">—</pre>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Raw Response</h2>
+        <button id="btnToggleRaw" class="btn btn-ghost">Toggle</button>
+      </div>
+      <pre id="raw" class="code hidden">{}</pre>
+    </section>
+
+    <footer class="footer">
+      <small>UI: <code>http://localhost:3000</code> • Backend: <code>http://localhost:8080</code></small>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
